@@ -73,7 +73,7 @@ pip install tensorflow streamlit numpy matplotlib pillow pandas scikit-learn jup
 
 The dataset is organized as **one folder per class** and loaded with `tf.keras.utils.image_dataset_from_directory`.
 
-- **Dataset source:** [Kaggle – Flower Recognition dataset](https://www.kaggle.com/datasets/alxmamaev/flowers-recognition) (includes daisy, dandelion, rose, sunflower, tulip)
+- **Dataset source:** [Kaggle – Flowers Dataset (imsparsh)](https://www.kaggle.com/datasets/imsparsh/flowers-dataset) (includes daisy, dandelion, rose, sunflower, tulip)
 - **Number of flower categories:** 5
 - **Flower categories:** `daisy`, `dandelion`, `rose`, `sunflower`, `tulip`
 - **Total images:** 4,317
