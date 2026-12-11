@@ -1,4 +1,4 @@
-# 🌸 Flower Classification Using Deep Learning
+# 🌸 Flower Classification
 
 <p align="center">
   <b>An image-classification application built with Deep Learning and Streamlit</b>
@@ -290,12 +290,6 @@ jupyter notebook Flower_Classification.ipynb
 
 - GitHub: [rushita-koradiya](https://github.com/rushita-koradiya)
 - Project repository: [Flower_Classification](https://github.com/rushita-koradiya/Flower_Classification)
-
----
-
-## 📄 License
-
-No particular open-source license is claimed here. Add a license to the repository if you intend to specify reuse and distribution permissions (e.g., MIT).
 
 ---
 
