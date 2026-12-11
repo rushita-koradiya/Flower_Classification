@@ -1,4 +1,4 @@
-# 🌸 Flower Classification Using Deep Learning
+# 🌸 Flower Classification
 
 <p align="center">
   <b>An image-classification application built with Deep Learning and Streamlit</b>
@@ -31,7 +31,7 @@ A Streamlit interface makes the model accessible through a simple web applicatio
 - Train and evaluate a CNN to recognize five flower categories.
 - Save the trained model and load it for prediction on new images.
 - Create an interactive application using Streamlit.
-- Expose a clean prediction function (`predict`) that returns the class, confidence, and all class probabilities.
+- Expose a clean prediction function that returns the class, confidence, and all class probabilities.
 
 ---
 
@@ -125,24 +125,6 @@ Results observed during training in the notebook (best validation epoch reported
 | Test / hold-out accuracy | Not evaluated separately in the current notebook |
 
 > Accuracy and loss curves, confusion matrix, and classification-report utilities are included in the notebook for fuller evaluation.
-
----
-
-## 🖥️ Application Preview
-
-Add screenshots of your Streamlit application to the repository and update the image paths below.
-
-![Application Home Page](screenshots/home.png)
-
-![Flower Prediction Result](screenshots/prediction.png)
-
-Suggested screenshot folder:
-
-```
-screenshots/
-├── home.png
-└── prediction.png
-```
 
 ---
 
@@ -290,12 +272,6 @@ jupyter notebook Flower_Classification.ipynb
 
 - GitHub: [rushita-koradiya](https://github.com/rushita-koradiya)
 - Project repository: [Flower_Classification](https://github.com/rushita-koradiya/Flower_Classification)
-
----
-
-## 📄 License
-
-No particular open-source license is claimed here. Add a license to the repository if you intend to specify reuse and distribution permissions (e.g., MIT).
 
 ---
 
